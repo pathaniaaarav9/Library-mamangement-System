@@ -18,7 +18,7 @@ A desktop library management application built with **Java (Swing)** and **MySQL
 
 ### 1. Clone the Repository
 ```bash
-git clone <YOUR_REPO_URL>
+git clone https://github.com/pathaniaaarav9/Library-mamangement-System
 cd library-mgmt
 ```
 
